@@ -85,7 +85,6 @@ class ResultPageState extends State<ResultPage> {
 
   @override
   Widget build(BuildContext context) {
-    double screenWidth = MediaQuery.of(context).size.width; // Fix: Use `of` method
     return Scaffold(
       appBar: AppBar(title: const Center(child: Text("نتيجة إعداد خدام"))),
       body: isLoading

@@ -25,7 +25,7 @@ class LoginPageState extends State<LoginPage> {
         );
       }
     } catch (e) {
-      print("Login failed: $e");
+      // Login failure handled silently or via UI
     }
   }
 
